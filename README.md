@@ -26,7 +26,10 @@ Too low → You'll get a hint.
 Correct → Earn 100 points.
 Don't lose all lives.
 Beat the timer before it reaches zero.
-🛠 Tech Stack
+
+## Tech Stack
+
+## Tech Stack
 Next.js
 React
 Tailwind CSS
